@@ -2,15 +2,21 @@
 
 Writes the single-line excuse to /output/entry.txt.
 Gate: UTF-8 text, 1-120 characters, not only white space.
+
+v2: v1's wrong-Zoom-link premise fell 265/3044 -> 741/3895, so this
+changes family to a domestic mishap that makes joining impossible.
+25 candidates, sliced head-to-head gate vs v1, 5-pass edit:
+see CANDIDATES.md.
 """
 
 import os
 
-# 5-pass edit of the gate winner: "on time" -> "punctual" hardens the
-# contrast, "just" is the hinge before the reveal, dash pause read aloud.
+# 5-pass edit, power pass: "talked" -> "negotiated" — a hostage
+# negotiation with a toddler is exactly how it feels, and the giggling
+# contrast before it is the punch. Read aloud, the comma pause lands it.
 LINE = (
-    "Sorry, I was punctual — just in last week's Zoom link, "
-    "nodding at an empty room for 20 minutes."
+    "Sorry — my toddler locked herself in the bathroom at 8:55, "
+    "giggling while I negotiated through the keyhole."
 )
 
 
