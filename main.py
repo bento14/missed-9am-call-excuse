@@ -3,20 +3,21 @@
 Writes the single-line excuse to /output/entry.txt.
 Gate: UTF-8 text, 1-120 characters, not only white space.
 
-v2: v1's wrong-Zoom-link premise fell 265/3044 -> 741/3895, so this
-changes family to a domestic mishap that makes joining impossible.
-25 candidates, sliced head-to-head gate vs v1, 5-pass edit:
-see CANDIDATES.md.
+v3: v2's toddler-keyhole premise fell 2667/4558 -> 2692/4656, so
+this changes family to a universal adult lockout that makes joining
+impossible. 25 candidates, sliced head-to-head gate vs v2, 5-pass
+edit: see CANDIDATES.md.
 """
 
 import os
 
-# 5-pass edit, power pass: "talked" -> "negotiated" — a hostage
-# negotiation with a toddler is exactly how it feels, and the giggling
-# contrast before it is the punch. Read aloud, the comma pause lands it.
+# 5-pass edit, power pass: "closed" -> "clicked shut" — the small
+# sound is the exact moment he knew. Read aloud, the comma before
+# "and the parcel" is the beat where the second misfortune lands:
+# locked out in a bathrobe, for a parcel that was not even his.
 LINE = (
-    "Sorry — my toddler locked herself in the bathroom at 8:55, "
-    "giggling while I negotiated through the keyhole."
+    "Sorry — I stepped out in my bathrobe for a parcel at 8:57, "
+    "the door clicked shut, and the parcel was for next door."
 )
 
 
