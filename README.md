@@ -16,17 +16,17 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-`main.py` writes one line (1–120 characters, UTF-8) to
+`main.py` writes one line (1-120 characters, UTF-8) to
 `/output/entry.txt`, exactly as the gate requires.
 
 ## How the line was chosen
 
-v2 upgrade: v1's wrong-Zoom-link line fell from 265/3044 to 741/3895
-between rounds, so 25 new candidates changed family to a domestic
-mishap that makes joining impossible. The top five went through a
-sliced head-to-head gate against v1, scored per judge criterion, and
-the winner got a 5-pass edit. Full list, scores, and edit notes:
-[CANDIDATES.md](CANDIDATES.md).
+v3 upgrade: v2's toddler-keyhole line fell from 2667/4558 to 2692/4656
+between rounds 5 and 6, so 25 new candidates changed family to a
+universal adult lockout that makes joining genuinely impossible. The
+top five went through a sliced head-to-head gate against v2, scored
+per judge criterion, and the winner got a 5-pass edit. Full list,
+scores, and edit notes: [CANDIDATES.md](CANDIDATES.md).
 
 ## License
 
