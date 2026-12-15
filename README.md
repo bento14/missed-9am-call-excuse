@@ -21,8 +21,10 @@ cat /output/entry.txt
 
 ## How the line was chosen
 
-25 candidates were drafted first (winners hide in 15–25), the top five
-went through a sliced head-to-head gate scored per judge criterion, and
+v2 upgrade: v1's wrong-Zoom-link line fell from 265/3044 to 741/3895
+between rounds, so 25 new candidates changed family to a domestic
+mishap that makes joining impossible. The top five went through a
+sliced head-to-head gate against v1, scored per judge criterion, and
 the winner got a 5-pass edit. Full list, scores, and edit notes:
 [CANDIDATES.md](CANDIDATES.md).
 
